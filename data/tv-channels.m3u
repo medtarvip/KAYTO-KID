@@ -1,0 +1,5 @@
+#EXTM3U
+# قنواتك الخاصة / Your own channels — يتم دمجها مع القائمة العالمية وتظهر في الأمر .tv / .تلفاز
+# الصيغة / Format:
+# #EXTINF:-1 tvg-id="MBC1.sa@SD" tvg-country="SA",MBC 1
+# https://example.com/stream.m3u8
